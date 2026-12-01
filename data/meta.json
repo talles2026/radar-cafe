@@ -1,28 +1,28 @@
 {
- "updatedAt": "2026-11-30T22:22:28Z",
+ "updatedAt": "2026-12-01T11:08:38Z",
  "automatico": true,
- "headline": "Café em reais mais barato: NY -2,8% e dólar +0,3%",
- "summary": "Em Nova York, o arábica está em 267,80 ¢/lb, -2,8% no dia e +0,0% em 5 pregões. O dólar comercial está em R$ 5,572 (+0,3% no dia). O CEPEA arábica de 30/11 ficou em R$ 1.655,43 por saca (-0,8%), e o conilon em R$ 875,94 (+0,1%). Em Londres, o robusta está em US$ 2.982 por tonelada (+1,2% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.653, numa faixa provável de R$ 1.534 a R$ 1.780.",
+ "headline": "Café em reais mais barato: NY -0,6% e dólar -0,1%",
+ "summary": "Em Nova York, o arábica está em 266,65 ¢/lb, -0,6% no dia e +1,5% em 5 pregões. O dólar comercial está em R$ 5,565 (-0,1% no dia). O CEPEA arábica de 30/11 ficou em R$ 1.655,43 por saca (-0,8%), e o conilon em R$ 875,94 (+0,1%). Em Londres, o robusta está em US$ 2.969 por tonelada (-0,4% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.632, numa faixa provável de R$ 1.517 a R$ 1.754.",
  "drivers": [
   {
    "dir": "baixa",
-   "t": "NY caiu 2,8% no dia (+0,0% na semana)."
+   "t": "NY caiu 0,6% no dia (+1,5% na semana)."
   },
   {
    "dir": "neutro",
-   "t": "Dólar ficou quase estável (+0,3%): sem efeito no preço em reais."
+   "t": "Dólar ficou quase estável (-0,1%): sem efeito no preço em reais."
   },
   {
-   "dir": "alta",
-   "t": "Londres (robusta) subiu 1,2% no dia."
+   "dir": "baixa",
+   "t": "Londres (robusta) caiu 0,4% no dia."
+  },
+  {
+   "dir": "baixa",
+   "t": "Previsão de 15 dias: 45% de chance de alta para o arábica."
   },
   {
    "dir": "neutro",
-   "t": "Previsão de 15 dias: 49% de chance de alta para o arábica."
-  },
-  {
-   "dir": "neutro",
-   "t": "Físico (CEPEA) está mais barato que o normal em relação a NY: -16,1% contra -2,9% na média."
+   "t": "Físico (CEPEA) está mais barato que o normal em relação a NY: -16,3% contra -2,9% na média."
   }
  ],
  "sources": [
@@ -51,7 +51,7 @@
    "url": "https://open-meteo.com/"
   }
  ],
- "pracasDate": "2026-11-30",
+ "pracasDate": "2026-12-01",
  "pracas": [
   {
    "praca": "Guaxupé (Sul de Minas)",

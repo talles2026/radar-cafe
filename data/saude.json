@@ -1,50 +1,48 @@
 {
- "verificadoEm": "2026-11-30T22:22:13Z",
+ "verificadoEm": "2026-12-01T11:08:10Z",
  "itens": {
   "NY": {
-   "ultimo": "2026-11-30",
-   "esperado": "2026-11-30",
+   "ultimo": "2026-12-01",
+   "esperado": "2026-12-01",
    "atrasoDiasUteis": 0,
    "estado": "ok"
   },
   "Dólar": {
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "esperado": "2026-11-30",
    "atrasoDiasUteis": 0,
    "estado": "ok"
   },
   "Londres": {
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "esperado": "2026-11-30",
    "atrasoDiasUteis": 0,
    "estado": "ok"
   },
   "CEPEA arábica": {
    "ultimo": "2026-11-30",
-   "esperado": "2026-11-27",
+   "esperado": "2026-11-30",
    "atrasoDiasUteis": 0,
    "estado": "ok"
   },
   "CEPEA conilon": {
    "ultimo": "2026-11-30",
-   "esperado": "2026-11-27",
+   "esperado": "2026-11-30",
    "atrasoDiasUteis": 0,
    "estado": "ok"
   },
   "Clima": {
-   "ultimo": "2026-11-30T22:22:13Z",
+   "ultimo": "2026-12-01T11:08:10Z",
    "estado": "ok"
   },
   "Praças": {
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "estado": "ok"
   },
   "Análise do dia": {
-   "ultimo": "2026-11-28T04:09:22Z",
-   "estado": "falha"
+   "ultimo": "2026-11-30T22:22:28Z",
+   "estado": "ok"
   }
  },
- "problemas": [
-  "Análise do dia"
- ]
+ "problemas": []
 }
