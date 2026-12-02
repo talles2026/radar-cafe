@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T11:08:10Z",
+ "updatedAt": "2026-12-02T06:48:22Z",
  "fontes": {
   "NY histórico (CNBC)": {
    "ok": true,
@@ -7,15 +7,15 @@
   },
   "NY 2º vencimento (CNBC)": {
    "ok": true,
-   "detalhe": "cotação do dia 260.9 (KCK7); suficiente para a emenda"
+   "detalhe": "cotação do dia 257.9 (KCK7); suficiente para a emenda"
   },
   "NY agora (CNBC)": {
    "ok": true,
-   "detalhe": "266.65 (KCH7) em 2026-12-01T05:57:34.000-0500"
+   "detalhe": "263.45 (KCH7) em 2026-12-02T01:38:14.000-0500"
   },
   "Londres (TradingView)": {
    "ok": true,
-   "detalhe": "2969 (Janeiro/27) em 2026-12-01"
+   "detalhe": "2927 (Janeiro/27) em 2026-12-01"
   },
   "Dólar PTAX (Banco Central)": {
    "ok": true,
@@ -23,11 +23,11 @@
   },
   "Dólar comercial histórico (CNBC)": {
    "ok": true,
-   "detalhe": "558 dias"
+   "detalhe": "543 dias"
   },
   "Dólar agora (CNBC)": {
    "ok": true,
-   "detalhe": "5.5646 em 2026-12-01T05:56:00.000-0500"
+   "detalhe": "5.5922 em 2026-12-01T18:48:00.000-0500"
   },
   "CEPEA arábica (Notícias Agrícolas)": {
    "ok": false,
@@ -43,11 +43,11 @@
   },
   "CEPEA série completa (arábica)": {
    "ok": true,
-   "detalhe": "7531 dias"
+   "detalhe": "7532 dias"
   },
   "CEPEA série completa (conilon)": {
    "ok": true,
-   "detalhe": "6174 dias"
+   "detalhe": "6175 dias"
   },
   "Emenda de contratos": {
    "ok": true,
@@ -59,9 +59,13 @@
   },
   "Praças de Minas (Agrolink)": {
    "ok": true,
-   "detalhe": "4 de 4 praças, até 2026-12-01"
+   "detalhe": "4 de 4 praças, até 2026-12-02"
   },
   "Clima (Open-Meteo)": {
+   "ok": false,
+   "detalhe": "0 regiões"
+  },
+  "Clima reserva (met.no)": {
    "ok": true,
    "detalhe": "4 regiões"
   }

@@ -1,28 +1,28 @@
 {
- "updatedAt": "2026-12-01T11:08:38Z",
+ "updatedAt": "2026-12-02T06:50:50Z",
  "automatico": true,
- "headline": "Café em reais mais barato: NY -0,6% e dólar -0,1%",
- "summary": "Em Nova York, o arábica está em 266,65 ¢/lb, -0,6% no dia e +1,5% em 5 pregões. O dólar comercial está em R$ 5,565 (-0,1% no dia). O CEPEA arábica de 30/11 ficou em R$ 1.655,43 por saca (-0,8%), e o conilon em R$ 875,94 (+0,1%). Em Londres, o robusta está em US$ 2.969 por tonelada (-0,4% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.632, numa faixa provável de R$ 1.517 a R$ 1.754.",
+ "headline": "Café em reais estável: NY 0,0% e dólar +0,4%",
+ "summary": "Em Nova York, o arábica está em 263,45 ¢/lb, 0,0% no dia e -2,4% em 5 pregões. O dólar comercial está em R$ 5,592 (+0,4% no dia). O CEPEA arábica de 01/12 ficou em R$ 1.636,34 por saca (-1,2%), e o conilon em R$ 874,27 (-0,2%). Em Londres, o robusta está em US$ 2.927 por tonelada (-1,8% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.619, numa faixa provável de R$ 1.508 a R$ 1.739.",
  "drivers": [
   {
+   "dir": "neutro",
+   "t": "NY ficou quase estável (0,0%) no dia (-2,4% na semana)."
+  },
+  {
+   "dir": "alta",
+   "t": "Dólar subiu 0,4%: café em reais tende a subir."
+  },
+  {
    "dir": "baixa",
-   "t": "NY caiu 0,6% no dia (+1,5% na semana)."
+   "t": "Londres (robusta) caiu 1,8% no dia."
+  },
+  {
+   "dir": "baixa",
+   "t": "Previsão de 15 dias: 44% de chance de alta para o arábica."
   },
   {
    "dir": "neutro",
-   "t": "Dólar ficou quase estável (-0,1%): sem efeito no preço em reais."
-  },
-  {
-   "dir": "baixa",
-   "t": "Londres (robusta) caiu 0,4% no dia."
-  },
-  {
-   "dir": "baixa",
-   "t": "Previsão de 15 dias: 45% de chance de alta para o arábica."
-  },
-  {
-   "dir": "neutro",
-   "t": "Físico (CEPEA) está mais barato que o normal em relação a NY: -16,3% contra -2,9% na média."
+   "t": "Físico (CEPEA) está mais barato que o normal em relação a NY: -16,0% contra -3,0% na média."
   }
  ],
  "sources": [
@@ -51,7 +51,7 @@
    "url": "https://open-meteo.com/"
   }
  ],
- "pracasDate": "2026-12-01",
+ "pracasDate": "2026-12-02",
  "pracas": [
   {
    "praca": "Guaxupé (Sul de Minas)",
@@ -68,14 +68,14 @@
   {
    "praca": "Varginha (Sul de Minas)",
    "tipo": "Tipo 6 bebida dura",
-   "preco": 1710,
-   "var": 1.79
+   "preco": 1660,
+   "var": -2.92
   },
   {
    "praca": "Manhuaçu (Matas de Minas)",
    "tipo": "Tipo 6 bebida dura",
-   "preco": 1659,
-   "var": -0.18
+   "preco": 1618,
+   "var": -2.47
   }
  ]
 }
