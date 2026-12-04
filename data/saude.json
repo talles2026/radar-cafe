@@ -1,8 +1,8 @@
 {
- "verificadoEm": "2026-12-03T21:44:36Z",
+ "verificadoEm": "2026-12-04T07:21:11Z",
  "itens": {
   "NY": {
-   "ultimo": "2026-12-03",
+   "ultimo": "2026-12-04",
    "esperado": "2026-12-03",
    "atrasoDiasUteis": 0,
    "estado": "ok"
@@ -21,26 +21,26 @@
   },
   "CEPEA arábica": {
    "ultimo": "2026-12-03",
-   "esperado": "2026-12-02",
+   "esperado": "2026-12-03",
    "atrasoDiasUteis": 0,
    "estado": "ok"
   },
   "CEPEA conilon": {
    "ultimo": "2026-12-03",
-   "esperado": "2026-12-02",
+   "esperado": "2026-12-03",
    "atrasoDiasUteis": 0,
    "estado": "ok"
   },
   "Clima": {
-   "ultimo": "2026-12-03T21:44:36Z",
+   "ultimo": "2026-12-04T07:21:11Z",
    "estado": "ok"
   },
   "Praças": {
-   "ultimo": "2026-12-03",
+   "ultimo": "2026-12-04",
    "estado": "ok"
   },
   "Análise do dia": {
-   "ultimo": "2026-12-03T11:21:04Z",
+   "ultimo": "2026-12-03T21:44:57Z",
    "estado": "ok"
   }
  },
