@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-05T00:51:41Z",
+ "geradoEm": "2026-12-05T03:46:56Z",
  "arabica": {
   "cepea": 1616.84,
   "cepeaData": "2026-12-04",
@@ -75,30 +75,30 @@
  "clima": [
   {
    "regiao": "Chapada de Minas (Angelândia)",
-   "chuva7d": 27.8,
+   "chuva7d": 16.0,
    "tmin": 16.9,
    "tmax": 31.6,
    "nota": "Chuva moderada prevista"
   },
   {
    "regiao": "Sul de Minas (Varginha)",
-   "chuva7d": 98.4,
-   "tmin": 16.4,
-   "tmax": 27.8,
+   "chuva7d": 105.9,
+   "tmin": 16.9,
+   "tmax": 28.0,
    "nota": "Chuva boa para a florada e o pegamento"
   },
   {
    "regiao": "Cerrado Mineiro (Patrocínio)",
-   "chuva7d": 47.3,
+   "chuva7d": 49.1,
    "tmin": 18.7,
-   "tmax": 28.7,
+   "tmax": 28.8,
    "nota": "Chuva boa para a florada e o pegamento"
   },
   {
    "regiao": "Conilon ES (Linhares)",
-   "chuva7d": 21.2,
+   "chuva7d": 17.8,
    "tmin": 22.4,
-   "tmax": 33.4,
+   "tmax": 33.7,
    "nota": "Chuva moderada prevista"
   }
  ]
