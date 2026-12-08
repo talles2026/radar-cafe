@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-07T22:44:22Z",
+ "updatedAt": "2026-12-08T07:51:00Z",
  "automatico": true,
- "headline": "Café em reais estável: NY -0,1% e dólar -0,3%",
- "summary": "Em Nova York, o arábica está em 267,80 ¢/lb, -0,1% no dia e -0,1% em 5 pregões. O dólar comercial está em R$ 5,687 (-0,3% no dia). O CEPEA arábica de 07/12 ficou em R$ 1.653,88 por saca (+2,3%), e o conilon em R$ 854,28 (-2,0%). Em Londres, o robusta está em US$ 2.785 por tonelada (-4,1% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.647, numa faixa provável de R$ 1.533 a R$ 1.769.",
+ "headline": "Café em reais estável: NY 0,0% e dólar -0,0%",
+ "summary": "Em Nova York, o arábica está em 269,40 ¢/lb, 0,0% no dia e +2,3% em 5 pregões. O dólar comercial está em R$ 5,686 (-0,0% no dia). O CEPEA arábica de 07/12 ficou em R$ 1.653,88 por saca (+2,3%), e o conilon em R$ 854,28 (-2,0%). Em Londres, o robusta está em US$ 2.785 por tonelada (-4,1% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.660, numa faixa provável de R$ 1.549 a R$ 1.779.",
  "drivers": [
   {
    "dir": "neutro",
-   "t": "NY ficou quase estável (-0,1%) no dia (-0,1% na semana)."
+   "t": "NY ficou quase estável (0,0%) no dia (+2,3% na semana)."
   },
   {
    "dir": "neutro",
-   "t": "Dólar ficou quase estável (-0,3%): sem efeito no preço em reais."
+   "t": "Dólar ficou quase estável (-0,0%): sem efeito no preço em reais."
   },
   {
    "dir": "baixa",
@@ -18,11 +18,11 @@
   },
   {
    "dir": "neutro",
-   "t": "Previsão de 15 dias: 48% de chance de alta para o arábica."
+   "t": "Previsão de 15 dias: 52% de chance de alta para o arábica."
   },
   {
    "dir": "neutro",
-   "t": "Físico (CEPEA) está mais barato que o normal em relação a NY: -17,9% contra -3,1% na média."
+   "t": "Físico (CEPEA) está mais barato que o normal em relação a NY: -18,4% contra -3,1% na média."
   }
  ],
  "sources": [
@@ -51,7 +51,7 @@
    "url": "https://open-meteo.com/"
   }
  ],
- "pracasDate": "2026-12-07",
+ "pracasDate": "2026-12-08",
  "pracas": [
   {
    "praca": "Guaxupé (Sul de Minas)",

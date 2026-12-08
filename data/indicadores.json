@@ -1,34 +1,34 @@
 {
- "geradoEm": "2026-12-07T22:44:22Z",
+ "geradoEm": "2026-12-08T07:51:00Z",
  "arabica": {
   "cepea": 1653.88,
   "cepeaData": "2026-12-07",
   "fisicoEstimadoHoje": 1654,
-  "bolsaUltimo": 267.8,
-  "bolsaData": "2026-12-07",
-  "bolsaVar1d": -0.0005598059339427808,
-  "bolsaVar5d": -0.001491424310216205,
-  "bolsaVar20d": 0.0020579981290926863,
+  "bolsaUltimo": 269.4,
+  "bolsaData": "2026-12-08",
+  "bolsaVar1d": 0.0,
+  "bolsaVar5d": 0.02258493072689305,
+  "bolsaVar20d": 0.013162843174125527,
   "previsao": {
    "7d": {
-    "centro": 1651,
+    "centro": 1657,
     "faixa70": [
-     1573,
-     1732
+     1581,
+     1736
     ],
-    "chanceAlta": 0.48
+    "chanceAlta": 0.52
    },
    "15d": {
-    "centro": 1647,
+    "centro": 1660,
     "faixa70": [
-     1533,
-     1769
+     1549,
+     1779
     ],
-    "chanceAlta": 0.48
+    "chanceAlta": 0.52
    }
   },
   "fisicoVsBolsa": {
-   "hoje": -0.1791,
+   "hoje": -0.1839,
    "media": -0.0311,
    "dias": 269
   }
@@ -61,45 +61,45 @@
    }
   },
   "fisicoVsBolsa": {
-   "hoje": -0.1011,
+   "hoje": -0.101,
    "media": -0.0486,
    "dias": 55
   }
  },
  "dolar": {
-  "ultimo": 5.6872,
-  "data": "2026-12-07",
-  "var1d": -0.0028404109829225366,
-  "var5d": 0.020619851766774833
+  "ultimo": 5.6859,
+  "data": "2026-12-08",
+  "var1d": -0.00017584272626558484,
+  "var5d": 0.016828212740083615
  },
  "clima": [
   {
    "regiao": "Chapada de Minas (Angelândia)",
-   "chuva7d": 9.1,
+   "chuva7d": 29.5,
    "tmin": 18.3,
-   "tmax": 33.0,
-   "nota": "Calor e pouca chuva: atenção à florada"
+   "tmax": 33.1,
+   "nota": "Chuva moderada prevista"
   },
   {
    "regiao": "Sul de Minas (Varginha)",
-   "chuva7d": 89.2,
-   "tmin": 17.7,
-   "tmax": 28.9,
+   "chuva7d": 52.2,
+   "tmin": 16.7,
+   "tmax": 29.4,
    "nota": "Chuva boa para a florada e o pegamento"
   },
   {
    "regiao": "Cerrado Mineiro (Patrocínio)",
-   "chuva7d": 46.1,
-   "tmin": 18.4,
-   "tmax": 29.7,
-   "nota": "Chuva boa para a florada e o pegamento"
+   "chuva7d": 23.8,
+   "tmin": 15.8,
+   "tmax": 29.6,
+   "nota": "Chuva moderada prevista"
   },
   {
    "regiao": "Conilon ES (Linhares)",
-   "chuva7d": 12.7,
-   "tmin": 22.9,
-   "tmax": 33.7,
-   "nota": "Chuva moderada prevista"
+   "chuva7d": 6.7,
+   "tmin": 23.6,
+   "tmax": 34.7,
+   "nota": "Calor e pouca chuva: atenção à florada"
   }
  ]
 }
