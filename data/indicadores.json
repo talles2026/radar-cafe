@@ -1,42 +1,42 @@
 {
- "geradoEm": "2026-12-08T21:18:28Z",
+ "geradoEm": "2026-12-09T05:56:10Z",
  "arabica": {
-  "cepea": 1653.88,
-  "cepeaData": "2026-12-07",
-  "fisicoEstimadoHoje": 1662,
+  "cepea": 1641.64,
+  "cepeaData": "2026-12-08",
+  "fisicoEstimadoHoje": 1642,
   "bolsaUltimo": 269.95,
-  "bolsaData": "2026-12-08",
-  "bolsaVar1d": 0.002041573867854529,
-  "bolsaVar5d": 0.024672613399127075,
-  "bolsaVar20d": 0.0152312899586311,
+  "bolsaData": "2026-12-09",
+  "bolsaVar1d": 0.0,
+  "bolsaVar5d": 0.012565641410352546,
+  "bolsaVar20d": 0.02002645002833936,
   "previsao": {
    "7d": {
-    "centro": 1666,
+    "centro": 1643,
     "faixa70": [
-     1590,
-     1746
+     1570,
+     1720
     ],
-    "chanceAlta": 0.52
+    "chanceAlta": 0.51
    },
    "15d": {
-    "centro": 1671,
+    "centro": 1645,
     "faixa70": [
-     1559,
-     1792
+     1538,
+     1760
     ],
-    "chanceAlta": 0.53
+    "chanceAlta": 0.51
    }
   },
   "fisicoVsBolsa": {
-   "hoje": -0.1839,
-   "media": -0.0311,
+   "hoje": -0.195,
+   "media": -0.0315,
    "dias": 269
   }
  },
  "conilon": {
-  "cepea": 854.28,
-  "cepeaData": "2026-12-07",
-  "fisicoEstimadoHoje": 842,
+  "cepea": 846.21,
+  "cepeaData": "2026-12-08",
+  "fisicoEstimadoHoje": 846,
   "bolsaUltimo": 2717.0,
   "bolsaData": "2026-12-08",
   "bolsaVar1d": -0.024416517055655285,
@@ -44,62 +44,62 @@
   "bolsaVar20d": -0.17215112736136506,
   "previsao": {
    "7d": {
-    "centro": 835,
+    "centro": 839,
     "faixa70": [
-     796,
-     876
+     800,
+     880
     ],
     "chanceAlta": 0.43
    },
    "15d": {
-    "centro": 827,
+    "centro": 830,
     "faixa70": [
-     770,
-     887
+     774,
+     891
     ],
     "chanceAlta": 0.39
    }
   },
   "fisicoVsBolsa": {
-   "hoje": -0.101,
-   "media": -0.0486,
-   "dias": 55
+   "hoje": -0.091,
+   "media": -0.0494,
+   "dias": 56
   }
  },
  "dolar": {
-  "ultimo": 5.7134,
+  "ultimo": 5.7107,
   "data": "2026-12-08",
-  "var1d": 0.004659832246039164,
-  "var5d": 0.02174612825923683
+  "var1d": 0.0041850568851220515,
+  "var5d": 0.021263278371901784
  },
  "clima": [
   {
    "regiao": "Chapada de Minas (Angelândia)",
-   "chuva7d": 28.2,
+   "chuva7d": 25.0,
    "tmin": 17.9,
-   "tmax": 32.9,
+   "tmax": 33.2,
    "nota": "Chuva moderada prevista"
   },
   {
    "regiao": "Sul de Minas (Varginha)",
-   "chuva7d": 37.1,
-   "tmin": 17.1,
-   "tmax": 29.4,
-   "nota": "Chuva moderada prevista"
+   "chuva7d": 41.3,
+   "tmin": 17.9,
+   "tmax": 29.6,
+   "nota": "Chuva boa para a florada e o pegamento"
   },
   {
    "regiao": "Cerrado Mineiro (Patrocínio)",
-   "chuva7d": 33.3,
-   "tmin": 16.0,
-   "tmax": 29.5,
-   "nota": "Chuva moderada prevista"
+   "chuva7d": 53.5,
+   "tmin": 19.0,
+   "tmax": 30.2,
+   "nota": "Chuva boa para a florada e o pegamento"
   },
   {
    "regiao": "Conilon ES (Linhares)",
-   "chuva7d": 12.8,
-   "tmin": 23.4,
-   "tmax": 34.4,
-   "nota": "Chuva moderada prevista"
+   "chuva7d": 9.2,
+   "tmin": 23.7,
+   "tmax": 34.6,
+   "nota": "Calor e pouca chuva: atenção à florada"
   }
  ]
 }

@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-08T21:18:28Z",
+ "updatedAt": "2026-12-09T05:56:10Z",
  "automatico": true,
- "headline": "Café em reais mais caro: NY +0,2% e dólar +0,5%",
- "summary": "Em Nova York, o arábica está em 269,95 ¢/lb, +0,2% no dia e +2,5% em 5 pregões. O dólar comercial está em R$ 5,713 (+0,5% no dia). O CEPEA arábica de 07/12 ficou em R$ 1.653,88 por saca (+2,3%), e o conilon em R$ 854,28 (-2,0%). Em Londres, o robusta está em US$ 2.717 por tonelada (-2,4% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.671, numa faixa provável de R$ 1.559 a R$ 1.792.",
+ "headline": "Café em reais estável: NY 0,0% e dólar +0,4%",
+ "summary": "Em Nova York, o arábica está em 269,95 ¢/lb, 0,0% no dia e +1,3% em 5 pregões. O dólar comercial está em R$ 5,711 (+0,4% no dia). O CEPEA arábica de 08/12 ficou em R$ 1.641,64 por saca (-0,7%), e o conilon em R$ 846,21 (-0,9%). Em Londres, o robusta está em US$ 2.717 por tonelada (-2,4% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.645, numa faixa provável de R$ 1.538 a R$ 1.760.",
  "drivers": [
   {
    "dir": "neutro",
-   "t": "NY ficou quase estável (+0,2%) no dia (+2,5% na semana)."
+   "t": "NY ficou quase estável (0,0%) no dia (+1,3% na semana)."
   },
   {
    "dir": "alta",
-   "t": "Dólar subiu 0,5%: café em reais tende a subir."
+   "t": "Dólar subiu 0,4%: café em reais tende a subir."
   },
   {
    "dir": "baixa",
@@ -18,11 +18,11 @@
   },
   {
    "dir": "neutro",
-   "t": "Previsão de 15 dias: 53% de chance de alta para o arábica."
+   "t": "Previsão de 15 dias: 51% de chance de alta para o arábica."
   },
   {
    "dir": "neutro",
-   "t": "Físico (CEPEA) está mais barato que o normal em relação a NY: -18,4% contra -3,1% na média."
+   "t": "Físico (CEPEA) está mais barato que o normal em relação a NY: -19,5% contra -3,1% na média."
   }
  ],
  "sources": [
@@ -51,7 +51,7 @@
    "url": "https://open-meteo.com/"
   }
  ],
- "pracasDate": "2026-12-08",
+ "pracasDate": "2026-12-09",
  "pracas": [
   {
    "praca": "Guaxupé (Sul de Minas)",
