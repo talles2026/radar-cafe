@@ -1,24 +1,24 @@
 {
- "updatedAt": "2026-12-09T23:59:55Z",
+ "updatedAt": "2026-12-10T10:43:02Z",
  "automatico": true,
- "headline": "Café em reais mais caro: NY +1,9% e dólar -0,6%",
- "summary": "Em Nova York, o arábica está em 275,00 ¢/lb, +1,9% no dia e +3,2% em 5 pregões. O dólar comercial está em R$ 5,677 (-0,6% no dia). O CEPEA arábica de 09/12 ficou em R$ 1.655,89 por saca (+0,9%), e o conilon em R$ 840,06 (-0,7%). Em Londres, o robusta está em US$ 2.780 por tonelada (+2,3% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.665, numa faixa provável de R$ 1.555 a R$ 1.783.",
+ "headline": "Café em reais estável: NY -0,4% e dólar -0,0%",
+ "summary": "Em Nova York, o arábica está em 274,00 ¢/lb, -0,4% no dia e +0,8% em 5 pregões. O dólar comercial está em R$ 5,678 (-0,0% no dia). O CEPEA arábica de 09/12 ficou em R$ 1.655,89 por saca (+0,9%), e o conilon em R$ 840,06 (-0,7%). Em Londres, o robusta está em US$ 2.735 por tonelada (-1,6% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.673, numa faixa provável de R$ 1.565 a R$ 1.788.",
  "drivers": [
   {
-   "dir": "alta",
-   "t": "NY subiu 1,9% no dia (+3,2% na semana)."
-  },
-  {
    "dir": "baixa",
-   "t": "Dólar caiu 0,6%: café em reais tende a cair."
-  },
-  {
-   "dir": "alta",
-   "t": "Londres (robusta) subiu 2,3% no dia."
+   "t": "NY caiu 0,4% no dia (+0,8% na semana)."
   },
   {
    "dir": "neutro",
-   "t": "Previsão de 15 dias: 53% de chance de alta para o arábica."
+   "t": "Dólar ficou quase estável (-0,0%): sem efeito no preço em reais."
+  },
+  {
+   "dir": "baixa",
+   "t": "Londres (robusta) caiu 1,6% no dia."
+  },
+  {
+   "dir": "alta",
+   "t": "Previsão de 15 dias: 58% de chance de alta para o arábica."
   },
   {
    "dir": "neutro",
@@ -51,7 +51,7 @@
    "url": "https://open-meteo.com/"
   }
  ],
- "pracasDate": "2026-12-09",
+ "pracasDate": "2026-12-10",
  "pracas": [
   {
    "praca": "Guaxupé (Sul de Minas)",
