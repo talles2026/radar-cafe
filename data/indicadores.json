@@ -1,34 +1,34 @@
 {
- "geradoEm": "2026-12-12T02:22:52Z",
+ "geradoEm": "2026-12-12T11:57:39Z",
  "arabica": {
   "cepea": 1656.52,
   "cepeaData": "2026-12-11",
   "fisicoEstimadoHoje": 1657,
-  "bolsaUltimo": 269.5,
+  "bolsaUltimo": 273.1,
   "bolsaData": "2026-12-11",
-  "bolsaVar1d": -0.021956087824351322,
-  "bolsaVar5d": 0.005784661317409956,
-  "bolsaVar20d": -0.014625228519195566,
+  "bolsaVar1d": -0.00889130829250584,
+  "bolsaVar5d": 0.01922000373203958,
+  "bolsaVar20d": -0.001462522851919501,
   "previsao": {
    "7d": {
-    "centro": 1664,
+    "centro": 1667,
     "faixa70": [
-     1586,
-     1747
-    ],
-    "chanceAlta": 0.54
-   },
-   "15d": {
-    "centro": 1674,
-    "faixa70": [
-     1558,
-     1798
+     1592,
+     1745
     ],
     "chanceAlta": 0.56
+   },
+   "15d": {
+    "centro": 1680,
+    "faixa70": [
+     1569,
+     1798
+    ],
+    "chanceAlta": 0.58
    }
   },
   "fisicoVsBolsa": {
-   "hoje": -0.1911,
+   "hoje": -0.2018,
    "media": -0.0328,
    "dias": 269
   }
@@ -75,31 +75,31 @@
  "clima": [
   {
    "regiao": "Chapada de Minas (Angelândia)",
-   "chuva7d": 42.8,
-   "tmin": 18.3,
-   "tmax": 32.8,
+   "chuva7d": 51.3,
+   "tmin": 18.7,
+   "tmax": 33.0,
    "nota": "Chuva boa para a florada e o pegamento"
   },
   {
    "regiao": "Sul de Minas (Varginha)",
-   "chuva7d": 45.2,
-   "tmin": 17.7,
-   "tmax": 29.7,
-   "nota": "Chuva boa para a florada e o pegamento"
+   "chuva7d": 35.2,
+   "tmin": 17.0,
+   "tmax": 29.8,
+   "nota": "Chuva moderada prevista"
   },
   {
    "regiao": "Cerrado Mineiro (Patrocínio)",
-   "chuva7d": 51.0,
-   "tmin": 19.4,
-   "tmax": 29.8,
-   "nota": "Chuva boa para a florada e o pegamento"
+   "chuva7d": 32.2,
+   "tmin": 19.2,
+   "tmax": 30.4,
+   "nota": "Chuva moderada prevista"
   },
   {
    "regiao": "Conilon ES (Linhares)",
-   "chuva7d": 8.3,
-   "tmin": 23.5,
-   "tmax": 36.5,
-   "nota": "Calor e pouca chuva: atenção à florada"
+   "chuva7d": 28.0,
+   "tmin": 22.8,
+   "tmax": 35.5,
+   "nota": "Chuva moderada prevista"
   }
  ]
 }
