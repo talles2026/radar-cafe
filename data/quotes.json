@@ -285,5 +285,5 @@
 {"date":"2026-12-10","kc":275.55,"updatedAt":"2026-12-11T11:43:54Z","kcHora":"2026-12-10T21:21:44.000-0500","kc2":267.3,"rc":2752.0,"rcContrato":"Janeiro/27","rc2":2743.0,"usdCom":5.7796,"usdComHora":"2026-12-10T17:30:00.000-0500","kcAdj":275.55,"rcAdj":2752.0,"usd":5.7344,"cepeaArabica":1667.79,"cepeaConilon":827.41},
 {"date":"2026-12-11","kc":273.1,"updatedAt":"2026-12-15T06:30:12Z","kcHora":"2026-12-11T18:00:00.000-0500","kc2":261.3,"rc":2636.0,"rcContrato":"Janeiro/27","rc2":2647.0,"usdCom":5.7445,"usdComHora":"2026-12-11T17:30:00.000-0500","kcAdj":273.1,"rcAdj":2636.0,"usd":5.7407,"cepeaArabica":1656.52,"cepeaConilon":815.59},
 {"date":"2026-12-14","kc":270.7,"updatedAt":"2026-12-15T06:30:12Z","rc":2607.0,"rcContrato":"Janeiro/27","rc2":2629.0,"usd":5.7686,"usdCom":5.7705,"usdComHora":"2026-12-14T17:54:00.000-0500","cepeaArabica":1654.6,"cepeaConilon":818.85,"kcAdj":270.7,"rcAdj":2607.0},
-{"date":"2026-12-15","kc":270.7,"updatedAt":"2026-12-15T06:30:12Z","kcHora":"2026-12-15T01:20:09.000-0500","kc2":262.2,"kcAdj":270.7}
+{"date":"2026-12-15","kc":274.8,"updatedAt":"2026-12-15T16:11:19Z","kcHora":"2026-12-15T11:01:16.000-0500","kc2":265.9,"kcAdj":274.8,"rc":2649.0,"rcContrato":"Janeiro/27","rc2":2662.0,"usdCom":5.7834,"usdComHora":"2026-12-15T11:11:00.000-0500","rcAdj":2649.0}
 ]
