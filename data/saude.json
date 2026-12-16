@@ -1,20 +1,20 @@
 {
- "verificadoEm": "2026-12-16T04:15:42Z",
+ "verificadoEm": "2026-12-16T09:56:52Z",
  "itens": {
   "NY": {
-   "ultimo": "2026-12-15",
+   "ultimo": "2026-12-16",
    "esperado": "2026-12-15",
    "atrasoDiasUteis": 0,
    "estado": "ok"
   },
   "Dólar": {
-   "ultimo": "2026-12-15",
+   "ultimo": "2026-12-16",
    "esperado": "2026-12-15",
    "atrasoDiasUteis": 0,
    "estado": "ok"
   },
   "Londres": {
-   "ultimo": "2026-12-15",
+   "ultimo": "2026-12-16",
    "esperado": "2026-12-15",
    "atrasoDiasUteis": 0,
    "estado": "ok"
@@ -32,15 +32,15 @@
    "estado": "ok"
   },
   "Clima": {
-   "ultimo": "2026-12-16T04:15:42Z",
+   "ultimo": "2026-12-16T09:56:52Z",
    "estado": "ok"
   },
   "Praças": {
-   "ultimo": "2026-12-15",
+   "ultimo": "2026-12-16",
    "estado": "ok"
   },
   "Análise do dia": {
-   "ultimo": "2026-12-15T16:11:33Z",
+   "ultimo": "2026-12-16T04:16:05Z",
    "estado": "ok"
   }
  },
