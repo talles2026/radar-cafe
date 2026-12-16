@@ -1,15 +1,15 @@
 {
- "verificadoEm": "2026-12-16T09:56:52Z",
+ "verificadoEm": "2026-12-16T19:24:14Z",
  "itens": {
   "NY": {
    "ultimo": "2026-12-16",
-   "esperado": "2026-12-15",
+   "esperado": "2026-12-16",
    "atrasoDiasUteis": 0,
    "estado": "ok"
   },
   "Dólar": {
    "ultimo": "2026-12-16",
-   "esperado": "2026-12-15",
+   "esperado": "2026-12-16",
    "atrasoDiasUteis": 0,
    "estado": "ok"
   },
@@ -32,7 +32,7 @@
    "estado": "ok"
   },
   "Clima": {
-   "ultimo": "2026-12-16T09:56:52Z",
+   "ultimo": "2026-12-16T19:24:14Z",
    "estado": "ok"
   },
   "Praças": {
@@ -40,7 +40,7 @@
    "estado": "ok"
   },
   "Análise do dia": {
-   "ultimo": "2026-12-16T04:16:05Z",
+   "ultimo": "2026-12-16T09:57:11Z",
    "estado": "ok"
   }
  },
