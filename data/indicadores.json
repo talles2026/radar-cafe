@@ -1,9 +1,9 @@
 {
- "geradoEm": "2026-12-17T20:02:22Z",
+ "geradoEm": "2026-12-17T23:32:32Z",
  "arabica": {
-  "cepea": 1652.74,
-  "cepeaData": "2026-12-16",
-  "fisicoEstimadoHoje": 1678,
+  "cepea": 1667.87,
+  "cepeaData": "2026-12-17",
+  "fisicoEstimadoHoje": 1668,
   "bolsaUltimo": 282.6,
   "bolsaData": "2026-12-17",
   "bolsaVar1d": 0.03706422018348632,
@@ -11,32 +11,32 @@
   "bolsaVar20d": 0.023913043478260843,
   "previsao": {
    "7d": {
-    "centro": 1687,
+    "centro": 1676,
     "faixa70": [
-     1615,
-     1761
+     1606,
+     1750
     ],
     "chanceAlta": 0.55
    },
    "15d": {
-    "centro": 1697,
+    "centro": 1686,
     "faixa70": [
-     1592,
-     1810
+     1582,
+     1797
     ],
     "chanceAlta": 0.57
    }
   },
   "fisicoVsBolsa": {
-   "hoje": -0.2043,
-   "media": -0.0346,
-   "dias": 269
+   "hoje": -0.2124,
+   "media": -0.0352,
+   "dias": 270
   }
  },
  "conilon": {
-  "cepea": 807.19,
-  "cepeaData": "2026-12-16",
-  "fisicoEstimadoHoje": 806,
+  "cepea": 812.38,
+  "cepeaData": "2026-12-17",
+  "fisicoEstimadoHoje": 812,
   "bolsaUltimo": 2710.0,
   "bolsaData": "2026-12-17",
   "bolsaVar1d": 0.013462976813762184,
@@ -44,33 +44,33 @@
   "bolsaVar20d": -0.09606404269513014,
   "previsao": {
    "7d": {
-    "centro": 799,
+    "centro": 805,
     "faixa70": [
-     761,
-     840
+     766,
+     846
     ],
-    "chanceAlta": 0.43
+    "chanceAlta": 0.42
    },
    "15d": {
-    "centro": 791,
+    "centro": 796,
     "faixa70": [
-     735,
-     851
+     740,
+     857
     ],
     "chanceAlta": 0.39
    }
   },
   "fisicoVsBolsa": {
-   "hoje": -0.127,
-   "media": -0.0555,
-   "dias": 62
+   "hoje": -0.118,
+   "media": -0.0565,
+   "dias": 63
   }
  },
  "dolar": {
-  "ultimo": 5.6772,
+  "ultimo": 5.6648,
   "data": "2026-12-17",
-  "var1d": -0.014836795252225476,
-  "var5d": -0.0177174890995917
+  "var1d": -0.016988564388220828,
+  "var5d": -0.01986296629524542
  },
  "clima": [
   {
