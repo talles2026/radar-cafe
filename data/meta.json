@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-16T19:24:48Z",
+ "updatedAt": "2026-12-17T01:00:43Z",
  "automatico": true,
- "headline": "Café em reais estável: NY +0,3% e dólar -0,1%",
- "summary": "Em Nova York, o arábica está em 273,45 ¢/lb, +0,3% no dia e -0,6% em 5 pregões. O dólar comercial está em R$ 5,775 (-0,1% no dia). O CEPEA arábica de 15/12 ficou em R$ 1.672,57 por saca (+1,1%), e o conilon em R$ 811,99 (-0,8%). Em Londres, o robusta está em US$ 2.674 por tonelada (+1,5% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.701, numa faixa provável de R$ 1.597 a R$ 1.811.",
+ "headline": "Café em reais estável: NY -0,1% e dólar -0,4%",
+ "summary": "Em Nova York, o arábica está em 272,50 ¢/lb, -0,1% no dia e -0,9% em 5 pregões. O dólar comercial está em R$ 5,761 (-0,4% no dia). O CEPEA arábica de 16/12 ficou em R$ 1.652,74 por saca (-1,2%), e o conilon em R$ 807,19 (-0,6%). Em Londres, o robusta está em US$ 2.674 por tonelada (+1,5% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.676, numa faixa provável de R$ 1.574 a R$ 1.785.",
  "drivers": [
   {
    "dir": "neutro",
-   "t": "NY ficou quase estável (+0,3%) no dia (-0,6% na semana)."
+   "t": "NY ficou quase estável (-0,1%) no dia (-0,9% na semana)."
   },
   {
-   "dir": "neutro",
-   "t": "Dólar ficou quase estável (-0,1%): sem efeito no preço em reais."
+   "dir": "baixa",
+   "t": "Dólar caiu 0,4%: café em reais tende a cair."
   },
   {
    "dir": "alta",
@@ -18,11 +18,11 @@
   },
   {
    "dir": "alta",
-   "t": "Previsão de 15 dias: 60% de chance de alta para o arábica."
+   "t": "Previsão de 15 dias: 59% de chance de alta para o arábica."
   },
   {
    "dir": "neutro",
-   "t": "Físico (CEPEA) está mais barato que o normal em relação a NY: -19,8% contra -3,4% na média."
+   "t": "Físico (CEPEA) está mais barato que o normal em relação a NY: -20,4% contra -3,5% na média."
   }
  ],
  "sources": [
