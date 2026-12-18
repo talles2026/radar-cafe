@@ -1,21 +1,21 @@
 {
- "updatedAt": "2026-12-18T01:40:33Z",
+ "updatedAt": "2026-12-18T15:42:01Z",
  "fontes": {
   "NY histórico (CNBC)": {
    "ok": true,
-   "detalhe": "513 pregões"
+   "detalhe": "512 pregões"
   },
   "NY 2º vencimento (CNBC)": {
    "ok": true,
-   "detalhe": "cotação do dia 270.2 (KCK7); suficiente para a emenda"
+   "detalhe": "cotação do dia 278.15 (KCK7); suficiente para a emenda"
   },
   "NY agora (CNBC)": {
    "ok": true,
-   "detalhe": "279.1 (KCH7) em 2026-12-17T20:30:31.000-0500"
+   "detalhe": "286.35 (KCH7) em 2026-12-18T10:32:02.000-0500"
   },
   "Londres (TradingView)": {
    "ok": true,
-   "detalhe": "2710 (Janeiro/27) em 2026-12-17"
+   "detalhe": "2757 (Janeiro/27) em 2026-12-18"
   },
   "Dólar PTAX (Banco Central)": {
    "ok": true,
@@ -23,11 +23,11 @@
   },
   "Dólar comercial histórico (CNBC)": {
    "ok": true,
-   "detalhe": "557 dias"
+   "detalhe": "540 dias"
   },
   "Dólar agora (CNBC)": {
    "ok": true,
-   "detalhe": "5.6648 em 2026-12-17T17:30:00.000-0500"
+   "detalhe": "5.6797 em 2026-12-18T10:42:00.000-0500"
   },
   "CEPEA arábica (Notícias Agrícolas)": {
    "ok": false,
