@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-18T23:45:08Z",
+ "updatedAt": "2026-12-19T01:33:11Z",
  "fontes": {
   "NY histórico (CNBC)": {
    "ok": true,
-   "detalhe": "512 pregões"
+   "detalhe": "513 pregões"
   },
   "NY 2º vencimento (CNBC)": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "Dólar PTAX (Banco Central)": {
    "ok": true,
-   "detalhe": "274 dias"
+   "detalhe": "273 dias"
   },
   "Dólar comercial histórico (CNBC)": {
    "ok": true,
-   "detalhe": "549 dias"
+   "detalhe": "541 dias"
   },
   "Dólar agora (CNBC)": {
    "ok": true,
