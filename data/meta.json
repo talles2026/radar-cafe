@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-19T01:33:27Z",
+ "updatedAt": "2026-12-21T18:51:35Z",
  "automatico": true,
- "headline": "Café em reais mais caro: NY +2,9% e dólar +0,2%",
- "summary": "Em Nova York, o arábica está em 287,25 ¢/lb, +2,9% no dia e +5,2% em 5 pregões. O dólar comercial está em R$ 5,678 (+0,2% no dia). O CEPEA arábica de 18/12 ficou em R$ 1.690,16 por saca (+1,3%), e o conilon em R$ 824,26 (+1,5%). Em Londres, o robusta está em US$ 2.753 por tonelada (+1,6% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.721, numa faixa provável de R$ 1.611 a R$ 1.838.",
+ "headline": "Café em reais estável: NY +0,5% e dólar -0,2%",
+ "summary": "Em Nova York, o arábica está em 287,80 ¢/lb, +0,5% no dia e +6,3% em 5 pregões. O dólar comercial está em R$ 5,665 (-0,2% no dia). O CEPEA arábica de 18/12 ficou em R$ 1.690,16 por saca (+1,3%), e o conilon em R$ 824,26 (+1,5%). Em Londres, o robusta está em US$ 2.802 por tonelada (+1,8% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.723, numa faixa provável de R$ 1.618 a R$ 1.834.",
  "drivers": [
   {
    "dir": "alta",
-   "t": "NY subiu 2,9% no dia (+5,2% na semana)."
+   "t": "NY subiu 0,5% no dia (+6,3% na semana)."
   },
   {
    "dir": "neutro",
-   "t": "Dólar ficou quase estável (+0,2%): sem efeito no preço em reais."
+   "t": "Dólar ficou quase estável (-0,2%): sem efeito no preço em reais."
   },
   {
    "dir": "alta",
-   "t": "Londres (robusta) subiu 1,6% no dia."
+   "t": "Londres (robusta) subiu 1,8% no dia."
   },
   {
    "dir": "alta",
@@ -22,7 +22,7 @@
   },
   {
    "dir": "neutro",
-   "t": "Físico (CEPEA) está mais barato que o normal em relação a NY: -21,7% contra -3,6% na média."
+   "t": "Físico (CEPEA) está mais barato que o normal em relação a NY: -21,4% contra -3,6% na média."
   }
  ],
  "sources": [
@@ -51,7 +51,7 @@
    "url": "https://open-meteo.com/"
   }
  ],
- "pracasDate": "2026-12-18",
+ "pracasDate": "2026-12-21",
  "pracas": [
   {
    "praca": "Guaxupé (Sul de Minas)",
@@ -68,14 +68,14 @@
   {
    "praca": "Varginha (Sul de Minas)",
    "tipo": "Tipo 6 bebida dura",
-   "preco": 1750,
-   "var": 0.57
+   "preco": 1800,
+   "var": 2.86
   },
   {
    "praca": "Manhuaçu (Matas de Minas)",
    "tipo": "Tipo 6 bebida dura",
-   "preco": 1714,
-   "var": 1.42
+   "preco": 1757,
+   "var": 2.51
   }
  ]
 }
