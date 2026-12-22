@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T16:38:35Z",
+ "updatedAt": "2026-12-22T21:42:48Z",
  "fontes": {
   "NY histórico (CNBC)": {
    "ok": true,
@@ -7,15 +7,15 @@
   },
   "NY 2º vencimento (CNBC)": {
    "ok": true,
-   "detalhe": "cotação do dia 274.35 (KCK7); suficiente para a emenda"
+   "detalhe": "cotação do dia 273.5 (KCK7); suficiente para a emenda"
   },
   "NY agora (CNBC)": {
    "ok": true,
-   "detalhe": "282.55 (KCH7) em 2026-12-22T11:28:33.000-0500"
+   "detalhe": "282.05 (KCH7) em 2026-12-22T16:32:44.000-0500"
   },
   "Londres (TradingView)": {
    "ok": true,
-   "detalhe": "2816 (Janeiro/27) em 2026-12-22"
+   "detalhe": "2823 (Janeiro/27) em 2026-12-22"
   },
   "Dólar PTAX (Banco Central)": {
    "ok": true,
@@ -23,11 +23,11 @@
   },
   "Dólar comercial histórico (CNBC)": {
    "ok": true,
-   "detalhe": "540 dias"
+   "detalhe": "555 dias"
   },
   "Dólar agora (CNBC)": {
    "ok": true,
-   "detalhe": "5.6678 em 2026-12-22T11:38:00.000-0500"
+   "detalhe": "5.6582 em 2026-12-22T16:42:00.000-0500"
   },
   "CEPEA arábica (Notícias Agrícolas)": {
    "ok": false,
@@ -47,7 +47,7 @@
   },
   "CEPEA série completa (conilon)": {
    "ok": true,
-   "detalhe": "6189 dias"
+   "detalhe": "6190 dias"
   },
   "Emenda de contratos": {
    "ok": true,

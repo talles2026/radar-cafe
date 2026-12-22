@@ -1,30 +1,30 @@
 {
- "geradoEm": "2026-12-22T16:38:57Z",
+ "geradoEm": "2026-12-22T21:43:18Z",
  "arabica": {
   "cepea": 1704.4,
   "cepeaData": "2026-12-21",
-  "fisicoEstimadoHoje": 1694,
-  "bolsaUltimo": 282.55,
+  "fisicoEstimadoHoje": 1690,
+  "bolsaUltimo": 282.05,
   "bolsaData": "2026-12-22",
-  "bolsaVar1d": -0.013270473197136368,
-  "bolsaVar5d": 0.03612027869453627,
-  "bolsaVar20d": 0.07597105864432585,
+  "bolsaVar1d": -0.015016588091496419,
+  "bolsaVar5d": 0.0342867620095344,
+  "bolsaVar20d": 0.07406702208682403,
   "previsao": {
    "7d": {
-    "centro": 1702,
+    "centro": 1697,
     "faixa70": [
-     1633,
-     1774
+     1628,
+     1770
     ],
-    "chanceAlta": 0.55
+    "chanceAlta": 0.54
    },
    "15d": {
-    "centro": 1712,
+    "centro": 1706,
     "faixa70": [
-     1610,
-     1821
+     1603,
+     1816
     ],
-    "chanceAlta": 0.57
+    "chanceAlta": 0.56
    }
   },
   "fisicoVsBolsa": {
@@ -34,43 +34,43 @@
   }
  },
  "conilon": {
-  "cepea": 825.06,
-  "cepeaData": "2026-12-21",
-  "fisicoEstimadoHoje": 831,
-  "bolsaUltimo": 2816.0,
+  "cepea": 825.45,
+  "cepeaData": "2026-12-22",
+  "fisicoEstimadoHoje": 825,
+  "bolsaUltimo": 2823.0,
   "bolsaData": "2026-12-22",
-  "bolsaVar1d": 0.0049964311206280865,
-  "bolsaVar5d": 0.0690964312832194,
-  "bolsaVar20d": -0.046716316858496976,
+  "bolsaVar1d": 0.007494646680942241,
+  "bolsaVar5d": 0.07175398633257402,
+  "bolsaVar20d": -0.04434664861205151,
   "previsao": {
    "7d": {
-    "centro": 834,
+    "centro": 828,
     "faixa70": [
-     795,
-     874
+     790,
+     868
     ],
     "chanceAlta": 0.53
    },
    "15d": {
-    "centro": 837,
+    "centro": 832,
     "faixa70": [
-     781,
-     898
+     776,
+     892
     ],
     "chanceAlta": 0.55
    }
   },
   "fisicoVsBolsa": {
-   "hoje": -0.1301,
-   "media": -0.0587,
-   "dias": 65
+   "hoje": -0.1387,
+   "media": -0.0599,
+   "dias": 66
   }
  },
  "dolar": {
-  "ultimo": 5.6678,
+  "ultimo": 5.6582,
   "data": "2026-12-22",
-  "var1d": 0.004644072603516625,
-  "var5d": -0.0198018089687495
+  "var1d": 0.0029424276800906757,
+  "var5d": -0.02146204797398965
  },
  "clima": [
   {
