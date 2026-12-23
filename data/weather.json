@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-23T16:28:55Z",
+ "updatedAt": "2026-12-23T21:29:36Z",
  "regioes": [
   {
    "regiao": "Chapada de Minas (Angelândia)",
    "chuva7d": 0,
-   "tmin": 17.9,
-   "tmax": 34.3,
+   "tmin": 18.0,
+   "tmax": 34.5,
    "dias": [
     "2026-12-23",
     "2026-12-24",
@@ -30,7 +30,7 @@
    "regiao": "Sul de Minas (Varginha)",
    "chuva7d": 2.9,
    "tmin": 19.1,
-   "tmax": 34.1,
+   "tmax": 34.0,
    "dias": [
     "2026-12-23",
     "2026-12-24",
@@ -41,21 +41,21 @@
     "2026-12-29"
    ],
    "chuvaDia": [
-    1.7,
+    0.3,
+    0.5,
     0.0,
     0.0,
-    0.0,
-    0.0,
-    1.2,
+    1.5,
+    0.6,
     0.0
    ],
    "nota": "Calor e pouca chuva: atenção à florada"
   },
   {
    "regiao": "Cerrado Mineiro (Patrocínio)",
-   "chuva7d": 0.3,
-   "tmin": 20.9,
-   "tmax": 36.4,
+   "chuva7d": 0.5,
+   "tmin": 21.1,
+   "tmax": 36.1,
    "dias": [
     "2026-12-23",
     "2026-12-24",
@@ -66,21 +66,21 @@
     "2026-12-29"
    ],
    "chuvaDia": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
     0.2,
-    0.1
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3,
+    0.0
    ],
    "nota": "Calor e pouca chuva: atenção à florada"
   },
   {
    "regiao": "Conilon ES (Linhares)",
-   "chuva7d": 2.1,
-   "tmin": 23.5,
-   "tmax": 35.1,
+   "chuva7d": 3.9,
+   "tmin": 23.6,
+   "tmax": 35.5,
    "dias": [
     "2026-12-23",
     "2026-12-24",
@@ -91,13 +91,13 @@
     "2026-12-29"
    ],
    "chuvaDia": [
-    0.0,
-    0.0,
     0.3,
-    1.2,
+    0.1,
+    0.5,
+    1.8,
     0.0,
     0.0,
-    0.6
+    1.2
    ],
    "nota": "Calor e pouca chuva: atenção à florada"
   }
