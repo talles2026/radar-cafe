@@ -1,24 +1,24 @@
 {
- "updatedAt": "2026-12-23T02:48:59Z",
+ "updatedAt": "2026-12-23T16:29:12Z",
  "automatico": true,
- "headline": "Café em reais mais barato: NY -2,1% e dólar +0,3%",
- "summary": "Em Nova York, o arábica está em 280,40 ¢/lb, -2,1% no dia e +2,8% em 5 pregões. O dólar comercial está em R$ 5,659 (+0,3% no dia). O CEPEA arábica de 22/12 ficou em R$ 1.699,04 por saca (-0,3%), e o conilon em R$ 825,45 (+0,0%). Em Londres, o robusta está em US$ 2.823 por tonelada (+0,7% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.713, numa faixa provável de R$ 1.608 a R$ 1.825.",
+ "headline": "Café em reais mais caro: NY +4,5% e dólar -0,2%",
+ "summary": "Em Nova York, o arábica está em 292,95 ¢/lb, +4,5% no dia e +7,5% em 5 pregões. O dólar comercial está em R$ 5,650 (-0,2% no dia). O CEPEA arábica de 22/12 ficou em R$ 1.699,04 por saca (-0,3%), e o conilon em R$ 825,45 (+0,0%). Em Londres, o robusta está em US$ 2.820 por tonelada (-0,1% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.778, numa faixa provável de R$ 1.653 a R$ 1.912.",
  "drivers": [
   {
-   "dir": "baixa",
-   "t": "NY caiu 2,1% no dia (+2,8% na semana)."
+   "dir": "alta",
+   "t": "NY subiu 4,5% no dia (+7,5% na semana)."
+  },
+  {
+   "dir": "neutro",
+   "t": "Dólar ficou quase estável (-0,2%): sem efeito no preço em reais."
+  },
+  {
+   "dir": "neutro",
+   "t": "Londres (robusta) ficou quase estável (-0,1%) no dia."
   },
   {
    "dir": "alta",
-   "t": "Dólar subiu 0,3%: café em reais tende a subir."
-  },
-  {
-   "dir": "alta",
-   "t": "Londres (robusta) subiu 0,7% no dia."
-  },
-  {
-   "dir": "alta",
-   "t": "Previsão de 15 dias: 55% de chance de alta para o arábica."
+   "t": "Previsão de 15 dias: 59% de chance de alta para o arábica."
   },
   {
    "dir": "neutro",
@@ -68,14 +68,14 @@
   {
    "praca": "Varginha (Sul de Minas)",
    "tipo": "Tipo 6 bebida dura",
-   "preco": 1800,
-   "var": 2.86
+   "preco": 1770,
+   "var": -1.67
   },
   {
    "praca": "Manhuaçu (Matas de Minas)",
    "tipo": "Tipo 6 bebida dura",
-   "preco": 1757,
-   "var": 2.51
+   "preco": 1712,
+   "var": -2.56
   }
  ]
 }
