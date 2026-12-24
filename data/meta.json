@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-23T21:30:00Z",
+ "updatedAt": "2026-12-24T01:48:31Z",
  "automatico": true,
- "headline": "Café em reais mais caro: NY +4,8% e dólar -0,3%",
- "summary": "Em Nova York, o arábica está em 293,80 ¢/lb, +4,8% no dia e +7,8% em 5 pregões. O dólar comercial está em R$ 5,645 (-0,3% no dia). O CEPEA arábica de 22/12 ficou em R$ 1.699,04 por saca (-0,3%), e o conilon em R$ 825,45 (+0,0%). Em Londres, o robusta está em US$ 2.828 por tonelada (+0,2% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.782, numa faixa provável de R$ 1.655 a R$ 1.918.",
+ "headline": "Café em reais mais caro: NY +5,4% e dólar -0,2%",
+ "summary": "Em Nova York, o arábica está em 295,45 ¢/lb, +5,4% no dia e +8,4% em 5 pregões. O dólar comercial está em R$ 5,646 (-0,2% no dia). O CEPEA arábica de 23/12 ficou em R$ 1.737,00 por saca (+2,2%), e o conilon em R$ 834,29 (+1,1%). Em Londres, o robusta está em US$ 2.828 por tonelada (+0,2% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.769, numa faixa provável de R$ 1.638 a R$ 1.910.",
  "drivers": [
   {
    "dir": "alta",
-   "t": "NY subiu 4,8% no dia (+7,8% na semana)."
+   "t": "NY subiu 5,4% no dia (+8,4% na semana)."
   },
   {
    "dir": "neutro",
-   "t": "Dólar ficou quase estável (-0,3%): sem efeito no preço em reais."
+   "t": "Dólar ficou quase estável (-0,2%): sem efeito no preço em reais."
   },
   {
    "dir": "neutro",
@@ -18,11 +18,11 @@
   },
   {
    "dir": "alta",
-   "t": "Previsão de 15 dias: 59% de chance de alta para o arábica."
+   "t": "Previsão de 15 dias: 60% de chance de alta para o arábica."
   },
   {
    "dir": "neutro",
-   "t": "Físico (CEPEA) está mais barato que o normal em relação a NY: -19,1% contra -3,7% na média."
+   "t": "Físico (CEPEA) está mais barato que o normal em relação a NY: -21,3% contra -3,8% na média."
   }
  ],
  "sources": [
@@ -51,7 +51,7 @@
    "url": "https://open-meteo.com/"
   }
  ],
- "pracasDate": "2026-12-23",
+ "pracasDate": "2026-12-24",
  "pracas": [
   {
    "praca": "Guaxupé (Sul de Minas)",
