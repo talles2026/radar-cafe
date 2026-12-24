@@ -1,30 +1,30 @@
 {
- "geradoEm": "2026-12-24T16:22:02Z",
+ "geradoEm": "2026-12-24T21:22:18Z",
  "arabica": {
   "cepea": 1737.0,
   "cepeaData": "2026-12-23",
-  "fisicoEstimadoHoje": 1735,
-  "bolsaUltimo": 294.8,
+  "fisicoEstimadoHoje": 1729,
+  "bolsaUltimo": 293.4,
   "bolsaData": "2026-12-24",
-  "bolsaVar1d": -0.002200033846674443,
-  "bolsaVar5d": 0.056252239340738086,
-  "bolsaVar20d": 0.09185185185185185,
+  "bolsaVar1d": -0.006938568285665969,
+  "bolsaVar5d": 0.05123611608742373,
+  "bolsaVar20d": 0.08666666666666667,
   "previsao": {
    "7d": {
-    "centro": 1745,
+    "centro": 1738,
     "faixa70": [
-     1659,
-     1834
+     1653,
+     1827
     ],
-    "chanceAlta": 0.55
+    "chanceAlta": 0.54
    },
    "15d": {
-    "centro": 1756,
+    "centro": 1748,
     "faixa70": [
-     1631,
-     1892
+     1623,
+     1884
     ],
-    "chanceAlta": 0.57
+    "chanceAlta": 0.56
    }
   },
   "fisicoVsBolsa": {
@@ -75,30 +75,30 @@
  "clima": [
   {
    "regiao": "Chapada de Minas (Angelândia)",
-   "chuva7d": 0.6,
+   "chuva7d": 0,
    "tmin": 18.1,
-   "tmax": 33.5,
+   "tmax": 33.3,
    "nota": "Calor e pouca chuva: atenção à florada"
   },
   {
    "regiao": "Sul de Minas (Varginha)",
-   "chuva7d": 0.9,
+   "chuva7d": 1.8,
    "tmin": 19.6,
-   "tmax": 34.5,
+   "tmax": 34.7,
    "nota": "Calor e pouca chuva: atenção à florada"
   },
   {
    "regiao": "Cerrado Mineiro (Patrocínio)",
    "chuva7d": 0,
-   "tmin": 20.8,
-   "tmax": 35.8,
+   "tmin": 21.0,
+   "tmax": 36.0,
    "nota": "Calor e pouca chuva: atenção à florada"
   },
   {
    "regiao": "Conilon ES (Linhares)",
-   "chuva7d": 2.6,
+   "chuva7d": 2.9,
    "tmin": 24.1,
-   "tmax": 35.2,
+   "tmax": 34.7,
    "nota": "Calor e pouca chuva: atenção à florada"
   }
  ]

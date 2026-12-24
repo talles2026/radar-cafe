@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-24T16:22:02Z",
+ "updatedAt": "2026-12-24T21:22:18Z",
  "automatico": true,
- "headline": "Café em reais estável: NY -0,2% e dólar +0,1%",
- "summary": "Em Nova York, o arábica está em 294,80 ¢/lb, -0,2% no dia e +5,6% em 5 pregões. O dólar comercial está em R$ 5,649 (+0,1% no dia). O CEPEA arábica de 23/12 ficou em R$ 1.737,00 por saca (+2,2%), e o conilon em R$ 834,29 (+1,1%). Em Londres, o robusta está em US$ 2.918 por tonelada (+3,2% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.756, numa faixa provável de R$ 1.631 a R$ 1.892.",
+ "headline": "Café em reais mais barato: NY -0,7% e dólar +0,1%",
+ "summary": "Em Nova York, o arábica está em 293,40 ¢/lb, -0,7% no dia e +5,1% em 5 pregões. O dólar comercial está em R$ 5,649 (+0,1% no dia). O CEPEA arábica de 23/12 ficou em R$ 1.737,00 por saca (+2,2%), e o conilon em R$ 834,29 (+1,1%). Em Londres, o robusta está em US$ 2.918 por tonelada (+3,2% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.748, numa faixa provável de R$ 1.623 a R$ 1.884.",
  "drivers": [
   {
-   "dir": "neutro",
-   "t": "NY ficou quase estável (-0,2%) no dia (+5,6% na semana)."
+   "dir": "baixa",
+   "t": "NY caiu 0,7% no dia (+5,1% na semana)."
   },
   {
    "dir": "neutro",
@@ -18,7 +18,7 @@
   },
   {
    "dir": "alta",
-   "t": "Previsão de 15 dias: 57% de chance de alta para o arábica."
+   "t": "Previsão de 15 dias: 56% de chance de alta para o arábica."
   },
   {
    "dir": "neutro",
@@ -68,14 +68,14 @@
   {
    "praca": "Varginha (Sul de Minas)",
    "tipo": "Tipo 6 bebida dura",
-   "preco": 1770,
-   "var": -1.67
+   "preco": 1820,
+   "var": 2.82
   },
   {
    "praca": "Manhuaçu (Matas de Minas)",
    "tipo": "Tipo 6 bebida dura",
-   "preco": 1712,
-   "var": -2.56
+   "preco": 1755,
+   "var": 2.51
   }
  ]
 }

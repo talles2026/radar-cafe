@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T16:21:49Z",
+ "updatedAt": "2026-12-24T21:21:58Z",
  "fontes": {
   "NY histórico (CNBC)": {
    "ok": true,
@@ -7,11 +7,11 @@
   },
   "NY 2º vencimento (CNBC)": {
    "ok": true,
-   "detalhe": "cotação do dia 286.8 (KCK7); suficiente para a emenda"
+   "detalhe": "cotação do dia 285.0 (KCK7); suficiente para a emenda"
   },
   "NY agora (CNBC)": {
    "ok": true,
-   "detalhe": "294.8 (KCH7) em 2026-12-24T11:11:37.000-0500"
+   "detalhe": "293.4 (KCH7) em 2026-12-24T15:30:00.000-0500"
   },
   "Londres (TradingView)": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "Dólar comercial histórico (CNBC)": {
    "ok": true,
-   "detalhe": "540 dias"
+   "detalhe": "555 dias"
   },
   "Dólar agora (CNBC)": {
    "ok": true,
