@@ -1,30 +1,30 @@
 {
- "geradoEm": "2026-12-25T02:43:55Z",
+ "geradoEm": "2026-12-25T16:28:30Z",
  "arabica": {
   "cepea": 1737.0,
   "cepeaData": "2026-12-23",
   "fisicoEstimadoHoje": 1729,
   "bolsaUltimo": 293.4,
-  "bolsaData": "2026-12-24",
-  "bolsaVar1d": -0.006938568285665969,
-  "bolsaVar5d": 0.05123611608742373,
-  "bolsaVar20d": 0.08666666666666667,
+  "bolsaData": "2026-12-25",
+  "bolsaVar1d": 0.0008528057308545556,
+  "bolsaVar5d": 0.02479916171847707,
+  "bolsaVar20d": 0.06477953184540008,
   "previsao": {
    "7d": {
-    "centro": 1738,
+    "centro": 1741,
     "faixa70": [
-     1653,
-     1827
-    ],
-    "chanceAlta": 0.54
-   },
-   "15d": {
-    "centro": 1748,
-    "faixa70": [
-     1623,
-     1884
+     1658,
+     1828
     ],
     "chanceAlta": 0.56
+   },
+   "15d": {
+    "centro": 1756,
+    "faixa70": [
+     1633,
+     1887
+    ],
+    "chanceAlta": 0.59
    }
   },
   "fisicoVsBolsa": {
@@ -38,26 +38,26 @@
   "cepeaData": "2026-12-23",
   "fisicoEstimadoHoje": 853,
   "bolsaUltimo": 2918.0,
-  "bolsaData": "2026-12-24",
-  "bolsaVar1d": 0.03182461103253176,
-  "bolsaVar5d": 0.07675276752767535,
-  "bolsaVar20d": 0.02135106755337768,
+  "bolsaData": "2026-12-25",
+  "bolsaVar1d": 0.0,
+  "bolsaVar5d": 0.05993461678169276,
+  "bolsaVar20d": -0.00950441276306857,
   "previsao": {
    "7d": {
-    "centro": 857,
-    "faixa70": [
-     816,
-     900
-    ],
-    "chanceAlta": 0.54
-   },
-   "15d": {
     "centro": 862,
     "faixa70": [
-     802,
-     926
+     823,
+     904
     ],
-    "chanceAlta": 0.56
+    "chanceAlta": 0.59
+   },
+   "15d": {
+    "centro": 873,
+    "faixa70": [
+     814,
+     936
+    ],
+    "chanceAlta": 0.64
    }
   },
   "fisicoVsBolsa": {
@@ -75,30 +75,30 @@
  "clima": [
   {
    "regiao": "Chapada de Minas (Angelândia)",
-   "chuva7d": 0.1,
-   "tmin": 18.1,
-   "tmax": 33.5,
+   "chuva7d": 1.1,
+   "tmin": 18.0,
+   "tmax": 33.8,
    "nota": "Calor e pouca chuva: atenção à florada"
   },
   {
    "regiao": "Sul de Minas (Varginha)",
-   "chuva7d": 1.9,
-   "tmin": 19.6,
-   "tmax": 34.7,
+   "chuva7d": 1.4,
+   "tmin": 19.9,
+   "tmax": 34.8,
    "nota": "Calor e pouca chuva: atenção à florada"
   },
   {
    "regiao": "Cerrado Mineiro (Patrocínio)",
-   "chuva7d": 0,
-   "tmin": 21.4,
-   "tmax": 36.0,
+   "chuva7d": 0.3,
+   "tmin": 20.9,
+   "tmax": 35.6,
    "nota": "Calor e pouca chuva: atenção à florada"
   },
   {
    "regiao": "Conilon ES (Linhares)",
-   "chuva7d": 2.4,
-   "tmin": 24.0,
-   "tmax": 35.0,
+   "chuva7d": 3.5,
+   "tmin": 23.9,
+   "tmax": 34.7,
    "nota": "Calor e pouca chuva: atenção à florada"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T02:43:38Z",
+ "updatedAt": "2026-12-25T16:28:09Z",
  "fontes": {
   "NY histórico (CNBC)": {
    "ok": true,
@@ -11,11 +11,11 @@
   },
   "NY agora (CNBC)": {
    "ok": true,
-   "detalhe": "293.4 (KCH7) em 2026-12-24T18:55:05.000-0500"
+   "detalhe": "293.4 (KCH7) em 2026-12-25T18:55:05.000-0500"
   },
   "Londres (TradingView)": {
    "ok": true,
-   "detalhe": "2918 (Janeiro/27) em 2026-12-24"
+   "detalhe": "2918 (Janeiro/27) em 2026-12-25"
   },
   "Dólar PTAX (Banco Central)": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "Dólar comercial histórico (CNBC)": {
    "ok": true,
-   "detalhe": "541 dias"
+   "detalhe": "539 dias"
   },
   "Dólar agora (CNBC)": {
    "ok": true,
