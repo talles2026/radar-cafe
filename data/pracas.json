@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-25T01:29:31Z",
+ "atualizadoEm": "2026-12-25T02:43:54Z",
  "pracas": [
   {
    "praca": "Guaxupé (Sul de Minas)",
@@ -20,14 +20,14 @@
    "tipo": "Tipo 6 bebida dura",
    "preco": 1820,
    "var": 2.82,
-   "data": "2026-12-24"
+   "data": "2026-12-25"
   },
   {
    "praca": "Manhuaçu (Matas de Minas)",
    "tipo": "Tipo 6 bebida dura",
    "preco": 1755,
    "var": 2.51,
-   "data": "2026-12-24"
+   "data": "2026-12-25"
   }
  ]
 }

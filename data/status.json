@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T01:29:10Z",
+ "updatedAt": "2026-12-25T02:43:38Z",
  "fontes": {
   "NY histórico (CNBC)": {
    "ok": true,
@@ -18,12 +18,12 @@
    "detalhe": "2918 (Janeiro/27) em 2026-12-24"
   },
   "Dólar PTAX (Banco Central)": {
-   "ok": false,
-   "detalhe": "Expecting value: line 1 column 1 (char 0)"
+   "ok": true,
+   "detalhe": "273 dias"
   },
   "Dólar comercial histórico (CNBC)": {
    "ok": true,
-   "detalhe": "556 dias"
+   "detalhe": "541 dias"
   },
   "Dólar agora (CNBC)": {
    "ok": true,
