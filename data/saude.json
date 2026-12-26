@@ -1,5 +1,5 @@
 {
- "verificadoEm": "2026-12-26T01:39:09Z",
+ "verificadoEm": "2026-12-26T02:34:02Z",
  "itens": {
   "NY": {
    "ultimo": "2026-12-25",
@@ -32,7 +32,7 @@
    "estado": "atencao"
   },
   "Clima": {
-   "ultimo": "2026-12-26T01:39:09Z",
+   "ultimo": "2026-12-26T02:34:02Z",
    "estado": "ok"
   },
   "Praças": {
@@ -40,7 +40,7 @@
    "estado": "ok"
   },
   "Análise do dia": {
-   "ultimo": "2026-12-25T21:31:21Z",
+   "ultimo": "2026-12-26T01:39:37Z",
    "estado": "ok"
   }
  },
