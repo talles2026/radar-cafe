@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-25T21:31:21Z",
+ "geradoEm": "2026-12-26T01:39:37Z",
  "arabica": {
   "cepea": 1737.0,
   "cepeaData": "2026-12-23",
@@ -68,23 +68,23 @@
  },
  "dolar": {
   "ultimo": 5.6487,
-  "data": "2026-12-24",
-  "var1d": 0.0006022709156290329,
-  "var5d": -0.003281986130961867
+  "data": "2026-12-25",
+  "var1d": 0.0,
+  "var5d": -0.005195308372371588
  },
  "clima": [
   {
    "regiao": "Chapada de Minas (Angelândia)",
-   "chuva7d": 1.1,
+   "chuva7d": 2.7,
    "tmin": 18.0,
-   "tmax": 33.5,
+   "tmax": 33.4,
    "nota": "Calor e pouca chuva: atenção à florada"
   },
   {
    "regiao": "Sul de Minas (Varginha)",
-   "chuva7d": 0.8,
+   "chuva7d": 0.9,
    "tmin": 19.9,
-   "tmax": 35.0,
+   "tmax": 34.2,
    "nota": "Calor e pouca chuva: atenção à florada"
   },
   {
@@ -96,9 +96,9 @@
   },
   {
    "regiao": "Conilon ES (Linhares)",
-   "chuva7d": 2.8,
+   "chuva7d": 6.6,
    "tmin": 24.2,
-   "tmax": 35.1,
+   "tmax": 34.5,
    "nota": "Calor e pouca chuva: atenção à florada"
   }
  ]
