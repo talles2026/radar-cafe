@@ -1,21 +1,21 @@
 {
- "updatedAt": "2026-12-26T02:34:02Z",
+ "updatedAt": "2026-12-28T19:57:19Z",
  "fontes": {
   "NY histórico (CNBC)": {
    "ok": true,
-   "detalhe": "513 pregões"
+   "detalhe": "511 pregões"
   },
   "NY 2º vencimento (CNBC)": {
    "ok": true,
-   "detalhe": "cotação do dia 285.0 (KCK7); suficiente para a emenda"
+   "detalhe": "cotação do dia 279.3 (KCK7); suficiente para a emenda"
   },
   "NY agora (CNBC)": {
    "ok": true,
-   "detalhe": "293.4 (KCH7) em 2026-12-25T18:55:05.000-0500"
+   "detalhe": "287.6 (KCH7) em 2026-12-28T14:47:14.000-0500"
   },
   "Londres (TradingView)": {
    "ok": true,
-   "detalhe": "2918 (Janeiro/27) em 2026-12-25"
+   "detalhe": "2918 (Janeiro/27) em 2026-12-28"
   },
   "Dólar PTAX (Banco Central)": {
    "ok": true,
@@ -23,11 +23,11 @@
   },
   "Dólar comercial histórico (CNBC)": {
    "ok": true,
-   "detalhe": "556 dias"
+   "detalhe": "554 dias"
   },
   "Dólar agora (CNBC)": {
    "ok": true,
-   "detalhe": "5.6487 em 2026-12-24T07:30:00.000-0500"
+   "detalhe": "5.6789 em 2026-12-28T14:57:00.000-0500"
   },
   "CEPEA arábica (Notícias Agrícolas)": {
    "ok": false,
@@ -59,7 +59,7 @@
   },
   "Praças de Minas (Agrolink)": {
    "ok": true,
-   "detalhe": "4 de 4 praças, até 2026-12-25"
+   "detalhe": "4 de 4 praças, até 2026-12-28"
   },
   "Clima (Open-Meteo)": {
    "ok": true,
