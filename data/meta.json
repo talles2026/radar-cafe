@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-28T19:57:47Z",
+ "updatedAt": "2026-12-29T02:54:23Z",
  "automatico": true,
- "headline": "Café em reais mais barato: NY -2,0% e dólar +0,5%",
- "summary": "Em Nova York, o arábica está em 287,60 ¢/lb, -2,0% no dia e +0,4% em 5 pregões. O dólar comercial está em R$ 5,679 (+0,5% no dia). O CEPEA arábica de 23/12 ficou em R$ 1.737,00 por saca (+2,2%), e o conilon em R$ 834,29 (+1,1%). Em Londres, o robusta está em US$ 2.918 por tonelada (0,0% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.733, numa faixa provável de R$ 1.613 a R$ 1.861.",
+ "headline": "Café em reais mais barato: NY -1,9% e dólar +0,5%",
+ "summary": "Em Nova York, o arábica está em 287,80 ¢/lb, -1,9% no dia e +0,5% em 5 pregões. O dólar comercial está em R$ 5,678 (+0,5% no dia). O CEPEA arábica de 28/12 ficou em R$ 1.721,83 por saca (-0,9%), e o conilon em R$ 836,60 (+0,3%). Em Londres, o robusta está em US$ 2.918 por tonelada (0,0% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.743, numa faixa provável de R$ 1.623 a R$ 1.872.",
  "drivers": [
   {
    "dir": "baixa",
-   "t": "NY caiu 2,0% no dia (+0,4% na semana)."
+   "t": "NY caiu 1,9% no dia (+0,5% na semana)."
   },
   {
    "dir": "alta",
@@ -22,7 +22,7 @@
   },
   {
    "dir": "neutro",
-   "t": "Físico (CEPEA) está mais barato que o normal em relação a NY: -21,3% contra -3,8% na média."
+   "t": "Físico (CEPEA) está mais barato que o normal em relação a NY: -20,3% contra -3,8% na média."
   }
  ],
  "sources": [
@@ -51,7 +51,7 @@
    "url": "https://open-meteo.com/"
   }
  ],
- "pracasDate": "2026-12-28",
+ "pracasDate": "2026-12-29",
  "pracas": [
   {
    "praca": "Guaxupé (Sul de Minas)",
