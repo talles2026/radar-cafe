@@ -1,33 +1,33 @@
 {
- "atualizadoEm": "2026-12-29T22:41:40Z",
+ "atualizadoEm": "2026-12-30T02:56:35Z",
  "pracas": [
   {
    "praca": "Guaxupé (Sul de Minas)",
    "tipo": "Tipo 6",
    "preco": 1667,
    "var": 0.52,
-   "data": "2026-12-29"
+   "data": "2026-12-30"
   },
   {
    "praca": "Patrocínio (Cerrado Mineiro)",
    "tipo": "Tipo 6",
    "preco": 1667,
    "var": -0.2,
-   "data": "2026-12-29"
+   "data": "2026-12-30"
   },
   {
    "praca": "Varginha (Sul de Minas)",
    "tipo": "Tipo 6 bebida dura",
    "preco": 1770,
    "var": -2.75,
-   "data": "2026-12-29"
+   "data": "2026-12-30"
   },
   {
    "praca": "Manhuaçu (Matas de Minas)",
    "tipo": "Tipo 6 bebida dura",
    "preco": 1727,
    "var": -1.6,
-   "data": "2026-12-29"
+   "data": "2026-12-30"
   }
  ]
 }
