@@ -1,24 +1,24 @@
 {
- "updatedAt": "2026-12-31T02:58:21Z",
+ "updatedAt": "2026-12-31T17:06:47Z",
  "automatico": true,
- "headline": "Café em reais mais caro: NY +0,3% e dólar +0,8%",
- "summary": "Em Nova York, o arábica está em 283,75 ¢/lb, +0,3% no dia e -4,0% em 5 pregões. O dólar comercial está em R$ 5,716 (+0,8% no dia). O CEPEA arábica de 30/12 ficou em R$ 1.705,66 por saca (+0,1%), e o conilon em R$ 835,83 (-0,1%). Em Londres, o robusta está em US$ 2.844 por tonelada (-1,0% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.721, numa faixa provável de R$ 1.605 a R$ 1.845.",
+ "headline": "Café em reais estável: NY -0,7% e dólar +0,8%",
+ "summary": "Em Nova York, o arábica está em 281,65 ¢/lb, -0,7% no dia e -3,9% em 5 pregões. O dólar comercial está em R$ 5,716 (+0,8% no dia). O CEPEA arábica de 30/12 ficou em R$ 1.705,66 por saca (+0,1%), e o conilon em R$ 835,83 (-0,1%). Em Londres, o robusta está em US$ 2.844 por tonelada (0,0% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.694, numa faixa provável de R$ 1.581 a R$ 1.814.",
  "drivers": [
   {
-   "dir": "alta",
-   "t": "NY subiu 0,3% no dia (-4,0% na semana)."
+   "dir": "baixa",
+   "t": "NY caiu 0,7% no dia (-3,9% na semana)."
   },
   {
    "dir": "alta",
    "t": "Dólar subiu 0,8%: café em reais tende a subir."
   },
   {
-   "dir": "baixa",
-   "t": "Londres (robusta) caiu 1,0% no dia."
+   "dir": "neutro",
+   "t": "Londres (robusta) ficou quase estável (0,0%) no dia."
   },
   {
-   "dir": "alta",
-   "t": "Previsão de 15 dias: 55% de chance de alta para o arábica."
+   "dir": "neutro",
+   "t": "Previsão de 15 dias: 52% de chance de alta para o arábica."
   },
   {
    "dir": "neutro",
@@ -68,14 +68,14 @@
   {
    "praca": "Varginha (Sul de Minas)",
    "tipo": "Tipo 6 bebida dura",
-   "preco": 1750,
-   "var": -1.13
+   "preco": 1760,
+   "var": 0.57
   },
   {
    "praca": "Manhuaçu (Matas de Minas)",
    "tipo": "Tipo 6 bebida dura",
-   "preco": 1705,
-   "var": -1.27
+   "preco": 1709,
+   "var": 0.23
   }
  ]
 }
