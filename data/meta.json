@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-30T22:44:22Z",
+ "updatedAt": "2026-12-31T02:58:21Z",
  "automatico": true,
  "headline": "Café em reais mais caro: NY +0,3% e dólar +0,8%",
- "summary": "Em Nova York, o arábica está em 283,60 ¢/lb, +0,3% no dia e -4,0% em 5 pregões. O dólar comercial está em R$ 5,716 (+0,8% no dia). O CEPEA arábica de 30/12 ficou em R$ 1.705,66 por saca (+0,1%), e o conilon em R$ 835,83 (-0,1%). Em Londres, o robusta está em US$ 2.844 por tonelada (-1,0% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.721, numa faixa provável de R$ 1.605 a R$ 1.845.",
+ "summary": "Em Nova York, o arábica está em 283,75 ¢/lb, +0,3% no dia e -4,0% em 5 pregões. O dólar comercial está em R$ 5,716 (+0,8% no dia). O CEPEA arábica de 30/12 ficou em R$ 1.705,66 por saca (+0,1%), e o conilon em R$ 835,83 (-0,1%). Em Londres, o robusta está em US$ 2.844 por tonelada (-1,0% no dia). Para os próximos 15 dias, a previsão do arábica aponta R$ 1.721, numa faixa provável de R$ 1.605 a R$ 1.845.",
  "drivers": [
   {
-   "dir": "neutro",
-   "t": "NY ficou quase estável (+0,3%) no dia (-4,0% na semana)."
+   "dir": "alta",
+   "t": "NY subiu 0,3% no dia (-4,0% na semana)."
   },
   {
    "dir": "alta",
@@ -51,7 +51,7 @@
    "url": "https://open-meteo.com/"
   }
  ],
- "pracasDate": "2026-12-30",
+ "pracasDate": "2026-12-31",
  "pracas": [
   {
    "praca": "Guaxupé (Sul de Minas)",
