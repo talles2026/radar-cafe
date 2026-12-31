@@ -1,28 +1,28 @@
 {
- "geradoEm": "2026-12-31T17:06:47Z",
+ "geradoEm": "2026-12-31T22:38:05Z",
  "arabica": {
   "cepea": 1705.66,
   "cepeaData": "2026-12-30",
-  "fisicoEstimadoHoje": 1689,
-  "bolsaUltimo": 281.65,
+  "fisicoEstimadoHoje": 1688,
+  "bolsaUltimo": 281.45,
   "bolsaData": "2026-12-31",
-  "bolsaVar1d": -0.007400881057268771,
-  "bolsaVar5d": -0.03922906361930756,
-  "bolsaVar20d": 0.036239882266372314,
+  "bolsaVar1d": -0.008105726872246755,
+  "bolsaVar5d": -0.039911308203991136,
+  "bolsaVar20d": 0.0355040470934509,
   "previsao": {
    "7d": {
-    "centro": 1691,
+    "centro": 1690,
     "faixa70": [
-     1614,
-     1771
+     1613,
+     1770
     ],
     "chanceAlta": 0.51
    },
    "15d": {
-    "centro": 1694,
+    "centro": 1692,
     "faixa70": [
-     1581,
-     1814
+     1579,
+     1813
     ],
     "chanceAlta": 0.52
    }
@@ -36,28 +36,28 @@
  "conilon": {
   "cepea": 835.83,
   "cepeaData": "2026-12-30",
-  "fisicoEstimadoHoje": 832,
-  "bolsaUltimo": 2844.0,
+  "fisicoEstimadoHoje": 835,
+  "bolsaUltimo": 2859.0,
   "bolsaData": "2026-12-31",
-  "bolsaVar1d": 0.0,
-  "bolsaVar5d": -0.025359835503769745,
-  "bolsaVar20d": -0.02602739726027392,
+  "bolsaVar1d": 0.0052742616033756295,
+  "bolsaVar5d": -0.020219328307059636,
+  "bolsaVar20d": -0.020890410958904093,
   "previsao": {
    "7d": {
-    "centro": 837,
+    "centro": 841,
     "faixa70": [
-     802,
-     874
+     805,
+     877
     ],
-    "chanceAlta": 0.56
+    "chanceAlta": 0.57
    },
    "15d": {
-    "centro": 843,
+    "centro": 848,
     "faixa70": [
-     791,
-     899
+     795,
+     903
     ],
-    "chanceAlta": 0.59
+    "chanceAlta": 0.6
    }
   },
   "fisicoVsBolsa": {
@@ -75,30 +75,30 @@
  "clima": [
   {
    "regiao": "Chapada de Minas (Angelândia)",
-   "chuva7d": 15.4,
-   "tmin": 18.6,
-   "tmax": 32.6,
+   "chuva7d": 17.0,
+   "tmin": 19.1,
+   "tmax": 31.0,
    "nota": "Chuva moderada prevista"
   },
   {
    "regiao": "Sul de Minas (Varginha)",
-   "chuva7d": 62.0,
-   "tmin": 18.9,
-   "tmax": 33.0,
+   "chuva7d": 60.5,
+   "tmin": 18.7,
+   "tmax": 33.4,
    "nota": "Chuva boa para a florada e o pegamento"
   },
   {
    "regiao": "Cerrado Mineiro (Patrocínio)",
-   "chuva7d": 55.0,
-   "tmin": 18.2,
-   "tmax": 32.5,
+   "chuva7d": 54.1,
+   "tmin": 19.3,
+   "tmax": 32.2,
    "nota": "Chuva boa para a florada e o pegamento"
   },
   {
    "regiao": "Conilon ES (Linhares)",
-   "chuva7d": 24.6,
-   "tmin": 22.9,
-   "tmax": 36.0,
+   "chuva7d": 29.6,
+   "tmin": 22.7,
+   "tmax": 35.4,
    "nota": "Chuva moderada prevista"
   }
  ]
