@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-31T22:37:44Z",
+ "updatedAt": "2027-01-01T03:04:55Z",
  "fontes": {
   "NY histórico (CNBC)": {
-   "ok": false,
-   "detalhe": "0 pregões"
+   "ok": true,
+   "detalhe": "513 pregões"
   },
   "NY 2º vencimento (CNBC)": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "NY agora (CNBC)": {
    "ok": true,
-   "detalhe": "281.45 (KCH7) em 2026-12-31T17:27:29.000-0500"
+   "detalhe": "281.45 (KCH7) em 2026-12-31T18:55:05.000-0500"
   },
   "Londres (TradingView)": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "Dólar PTAX (Banco Central)": {
    "ok": true,
-   "detalhe": "274 dias"
+   "detalhe": "273 dias"
   },
   "Dólar comercial histórico (CNBC)": {
    "ok": true,
-   "detalhe": "555 dias"
+   "detalhe": "540 dias"
   },
   "Dólar agora (CNBC)": {
    "ok": true,
