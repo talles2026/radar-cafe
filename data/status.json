@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T03:04:55Z",
+ "updatedAt": "2027-01-01T17:16:12Z",
  "fontes": {
   "NY histórico (CNBC)": {
    "ok": true,
@@ -11,11 +11,11 @@
   },
   "NY agora (CNBC)": {
    "ok": true,
-   "detalhe": "281.45 (KCH7) em 2026-12-31T18:55:05.000-0500"
+   "detalhe": "281.45 (KCH7) em 2027-01-01T18:55:05.000-0500"
   },
   "Londres (TradingView)": {
    "ok": true,
-   "detalhe": "2859 (Janeiro/27) em 2026-12-31"
+   "detalhe": "2859 (Janeiro/27) em 2027-01-01"
   },
   "Dólar PTAX (Banco Central)": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "Dólar comercial histórico (CNBC)": {
    "ok": true,
-   "detalhe": "540 dias"
+   "detalhe": "555 dias"
   },
   "Dólar agora (CNBC)": {
    "ok": true,
@@ -59,7 +59,7 @@
   },
   "Praças de Minas (Agrolink)": {
    "ok": true,
-   "detalhe": "4 de 4 praças, até 2026-12-31"
+   "detalhe": "4 de 4 praças, até 2027-01-01"
   },
   "Clima (Open-Meteo)": {
    "ok": true,
